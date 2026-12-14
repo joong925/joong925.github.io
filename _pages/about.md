@@ -27,6 +27,13 @@ latest_posts:
   limit: 3 
 ---
 <style>
+  .profile .more-info {
+    font-size: 0.75rem !important;
+    line-height: 1.3;
+  }
+  .profile .more-info p {
+    margin-bottom: 0.15rem;
+  }
   .profile img {
     max-width: 200px !important;
     width: 100% !important;
