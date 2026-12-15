@@ -30,6 +30,7 @@ latest_posts:
   .profile .more-info {
     font-size: 0.6rem !important;
     line-height: 1.2;
+    text-align: right;
   }
   .profile .more-info p {
     margin-bottom: 0.15rem;
