@@ -9,8 +9,8 @@ profile:
   image: joong.jpg
   image_circular: false
   more_info: >
-    <p>Incoming Ph.D. Student, SNU          </p>
-    <p>Principal Researcher, Tesollo          </p>
+    <p>Incoming Ph.D. Student, SNU</p>
+    <p>Principal Researcher, Tesollo</p>
   
 news: true 
 selected_papers: false
@@ -30,7 +30,7 @@ latest_posts:
   .profile .more-info {
     font-size: 0.6rem !important;
     line-height: 1.2;
-    text-align: right;
+    text-align: center;
   }
   .profile .more-info p {
     margin-bottom: 0.15rem;
