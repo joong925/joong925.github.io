@@ -36,7 +36,7 @@ latest_posts:
     margin-bottom: 0.15rem;
   }
   .profile img {
-    max-width: 210px !important;
+    max-width: 215px !important;
     width: 100% !important;
     height: auto !important;
   }
