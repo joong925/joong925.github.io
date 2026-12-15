@@ -28,8 +28,8 @@ latest_posts:
 ---
 <style>
   .profile .more-info {
-    font-size: 0.75rem !important;
-    line-height: 1.3;
+    font-size: 0.6rem !important;
+    line-height: 1.2;
   }
   .profile .more-info p {
     margin-bottom: 0.15rem;
@@ -48,6 +48,5 @@ I hold a B.S. in Robotics from Kwangwoon University under the guidance of Prof. 
 By bridging the gap between human biomechanics and robotic kinematics, my goal is to achieve human-level dexterous manipulation in both industrial and academic applications.
 
 **Research Interests:**
-* Deep Learning and Reinforcement Learning
 * Visual Perception and Dexterous Manipulation
 * Human Movement Analysis and Biomechanics
